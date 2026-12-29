@@ -4,6 +4,8 @@ A small REST API for tracking job applications, built with Node.js, Express and 
 
 **Live API:** https://job-api-tau.vercel.app
 
+This project deploys from `main` to Vercel: every push to `main` redeploys automatically.
+
 The live deployment needs a MongoDB connection string set as `MONGODB_URI` in its Vercel project. Until that variable is set, requests that read or write data return a timeout error.
 
 ## Stack
